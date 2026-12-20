@@ -12,3 +12,9 @@ It comes from `ReleasableAircraft.zip`, from
 <https://registry.faa.gov/database/ReleasableAircraft.zip> (the FAA's site
 turns scripts away, so download it in a browser).
 
+
+## fleet/united.json
+
+United's aircraft: ship number → tail number and type code, and the date
+the list was read. It comes from the United Fleet Site's public sheet
+(<https://unitedfleetsite.com>).
